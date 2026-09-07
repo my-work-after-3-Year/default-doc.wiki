@@ -1,0 +1,2 @@
+Welcome to the default-doc wiki!
+https://docs.github.com/de/migrations/importing-source-code/using-github-importer/about-github-importer
